@@ -8,7 +8,7 @@ Run on an isolated VM, as root (Linux) or Administrator (Windows).
 """
 import json, os, platform, shutil, subprocess, sys
 
-FLAG = "W3LL_D0N3_M7_M4N"
+FLAG = "ARM{W3LL_D0N3_M7_M4N}"
 SHARE = "public"
 
 # ---------------- Linux (Samba) ----------------
