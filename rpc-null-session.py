@@ -8,7 +8,7 @@ Use a separate isolated VM. Run as root (Linux) or Administrator (Windows).
 """
 import json, os, platform, secrets, shutil, subprocess, sys
 
-FLAG = "70U_4R3_D1GG1NG_1N"
+FLAG = "ARM{70U_4R3_D1GG1NG_1N}"
 SHARE = "vault$"            # hidden share, leaked through RPC
 USER = "svc_ctfbackup"      # account that exists only for this challenge
 HINT = r"Backups kept in share vault$"
